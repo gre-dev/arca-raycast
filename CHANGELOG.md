@@ -1,5 +1,10 @@
 # Arca Changelog
 
+## [Embed Cards & Dependency Updates] - 2026-12-19
+
+- Added inline embed cards for Arca documents, mindmaps and projects
+- Updated Raycast API, utilities and build dependencies
+
 ## [Embed Documents, Mindmaps & Projects] - 2026-06-12
 
 - Embed documents, mindmaps & projects inline with compact embed cards
